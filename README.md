@@ -1,16 +1,50 @@
-## Hi there 👋
+# 👋 Hi, I'm Ahsan Ishtiaq
 
-<!--
-**prof-ahsan/prof-ahsan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Front-End Developer** passionate about building modern and responsive web applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+* 🌱 I’m currently learning **WordPress**
+* 🎯 My goal is to become a **Full Stack Developer**
+* 💡 I enjoy creating **Portfolio Websites** and **Landing Pages**
+* ⚡ Always improving my skills and exploring new technologies
+
+---
+
+## 🛠️ Skills & Technologies
+
+* 🌐 HTML
+* 🎨 CSS
+* ⚡ JavaScript
+* 🧩 Bootstrap
+* ⚛️ React
+* 💨 Tailwind CSS
+
+---
+
+## 📌 Projects
+
+* 💼 Portfolio Websites
+* 🚀 Landing Pages
+
+---
+
+## 📈 Goals
+
+* Become a Full Stack Developer
+* Build real-world projects
+* Work on freelance & professional projects
+
+---
+
+## 📫 Connect With Me
+
+Email: contact.ahsanishtiaq@gmail.com
+
+---
+
+⭐ *Thanks for visiting my profile!*
+
+
